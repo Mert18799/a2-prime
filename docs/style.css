@@ -65,12 +65,12 @@ section { padding: 72px 0; }
 
 /* more */
 .more h2, .faq h2, .notes h2 { font-size: 30px; margin-bottom: 22px; }
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 18px; }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
-.card h3 { font-size: 16px; margin-bottom: 6px; }
+.cpic { aspect-ratio: 16 / 10; margin: -2px -4px 14px; border-radius: 9px; background: #0B0A14; border: 1px solid rgba(42, 38, 64, .7); overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.cpic img { width: 100%; height: 100%; object-fit: contain; }
+.card h3 { font-size: 17px; margin-bottom: 6px; }
 .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
-.themes { display: flex; justify-content: center; align-items: flex-start; gap: 22px; margin-top: 34px; flex-wrap: wrap; }
-.themes img { width: 220px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0, 0, 0, .5); }
 
 /* faq */
 .faq details { border: 1px solid var(--line); border-radius: 10px; background: var(--panel); margin: 10px 0; }

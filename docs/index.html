@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A2 PRIME – Aion 2 overlay for Windows</title>
+<meta name="description" content="A2 PRIME: a free Windows overlay for Aion 2 (EU). Craft prices from your server and the World Market, session rates, daily limits, boss timers and a DPS meter.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A2 PRIME – Aion 2 overlay for Windows">
+<meta property="og:description" content="Craft prices from your server and the World Market, live session rates, daily limits that fill themselves. Free, for Windows.">
+<meta property="og:url" content="https://mert18799.github.io/a2-prime/">
+<meta property="og:image" content="https://mert18799.github.io/a2-prime/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07060E">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#top"><img src="img/icon.png" alt="" width="28" height="28">A2 PRIME</a>
+  <nav>
+    <a href="#features" data-i18n="navFeatures">Features</a>
+    <a href="#notes" data-i18n="navNotes">Patch notes</a>
+    <a href="#faq" data-i18n="navFaq">FAQ</a>
+    <a href="#discord" data-i18n="navDiscord">Discord</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="tr" aria-pressed="false">TR</button></div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <h1><span data-i18n="heroPre">The </span><span class="hi" data-i18n="heroHi">Aion 2</span><span data-i18n="heroPost"> overlay that does the math for you.</span></h1>
+      <p class="lead" data-i18n="heroLine">Craft prices from your server and the World Market, live session rates, daily limits that fill themselves. Free, for Windows.</p>
+      <div class="cta">
+        <a class="btn" data-dl href="https://github.com/Mert18799/a2-prime/releases/latest/download/A2-PRIME.exe"><span aria-hidden="true">⬇</span> <span data-dl-label>Download</span><span class="tag" data-beta hidden data-i18n="beta">beta</span></a>
+        <a class="btn2" href="#features" data-i18n="seeFeatures">See features</a>
+      </div>
+      <p class="small" data-i18n="heroSafe">Reads the game's network packets and its screen · never writes to the game</p>
+    </div>
+    <div class="hero-shots" aria-hidden="true">
+      <img class="shot s-craft" src="img/craft.png" srcset="img/craft@2x.png 2x" width="452" height="372" alt="">
+      <img class="shot s-timers" src="img/timers.png" srcset="img/timers@2x.png 2x" width="272" height="356" alt="">
+      <img class="shot s-sess" src="img/sessions.png" srcset="img/sessions@2x.png 2x" width="272" height="249" alt="">
+    </div>
+  </section>
+
+  <section class="feature" id="features">
+    <img class="shot" src="img/craft.png" srcset="img/craft@2x.png 2x" width="452" height="372" data-i18n-alt="craftAlt" alt="Craft Calculator: materials, Have / Need, server and World Market prices">
+    <div>
+      <p class="kicker" data-i18n="craftKicker">Craft Calculator</p>
+      <h2 data-i18n="craftTitle">Know what a craft costs before you open the market.</h2>
+      <ul>
+        <li data-i18n="craftP1">Have and Need for every material, counting your bag and both warehouses.</li>
+        <li data-i18n="craftP2">The cheapest price on your server's market and on the World Market side by side, with what is left to buy.</li>
+        <li data-i18n="craftP3">Opens by itself on the game's craft screen with the recipe you picked.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="feature flip">
+    <img class="shot" src="img/sessions.png" srcset="img/sessions@2x.png 2x" width="272" height="249" data-i18n-alt="sessAlt" alt="Sessions window: Abyss, Grind and Rift sessions with per hour rates">
+    <div>
+      <p class="kicker" data-i18n="sessKicker">Sessions</p>
+      <h2 data-i18n="sessTitle">See what your time is worth, per hour.</h2>
+      <ul>
+        <li data-i18n="sessP1">Abyss, Grind and Rift sessions start by themselves when you get there.</li>
+        <li data-i18n="sessP2">Abyss Points, Rank Points and Kina per hour, counted only while you are actually earning.</li>
+        <li data-i18n="sessP3">Player kills and unique drops on the side, a Reset button for a fresh start.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="feature">
+    <img class="shot" src="img/timers.png" srcset="img/timers@2x.png 2x" width="272" height="356" data-i18n-alt="timersAlt" alt="Event Timers: daily limits, gathered materials by grade, events and field bosses">
+    <div>
+      <p class="kicker" data-i18n="timersKicker">Event Timers</p>
+      <h2 data-i18n="timersTitle">Your day at a glance, over the game.</h2>
+      <ul>
+        <li data-i18n="timersP1">Daily Kina (Bound) and Gathering limits fill up as you play: no typing, no ticking.</li>
+        <li data-i18n="timersP2">Under Gathering, today's materials by grade: Normal, Rare, Epic, Unique.</li>
+        <li data-i18n="timersP3">The orange ! lights up when one of your characters is full on energy or keys, and shows which.</li>
+        <li data-i18n="timersP4">Events, resets and field bosses with countdowns and teleport numbers.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="more">
+    <h2 data-i18n="moreTitle">And more</h2>
+    <div class="cards">
+      <div class="card"><h3 data-i18n="mDpsT">DPS meter</h3><p data-i18n="mDpsP">Party damage, boss HP and time to kill on every boss fight.</p></div>
+      <div class="card"><h3 data-i18n="mLogsT">Combat Logs</h3><p data-i18n="mLogsP">Every fight saved: per-skill damage, crits, back attacks, PvP deaths and kills.</p></div>
+      <div class="card"><h3 data-i18n="mBmT">Black Market</h3><p data-i18n="mBmP">Badges on the market's cards: pets and skins you miss, phases, bought.</p></div>
+      <div class="card"><h3 data-i18n="mTrackT">Skill Tracker</h3><p data-i18n="mTrackP">Your cooldowns and buffs in a strip, the cooldowns worked out for you.</p></div>
+      <div class="card"><h3 data-i18n="mCheckT">Daily / Weekly</h3><p data-i18n="mCheckP">A checklist the game fills in: commands, Odyle, arena and more.</p></div>
+      <div class="card"><h3 data-i18n="mObsT">Streaming</h3><p data-i18n="mObsP">Every overlay in OBS or Streamlabs as a browser source.</p></div>
+      <div class="card"><h3 data-i18n="mPlaceT">Placement</h3><p data-i18n="mPlaceP">Drag and resize every overlay, with a grid and centre guides.</p></div>
+      <div class="card"><h3 data-i18n="mThemeT">Themes</h3><p data-i18n="mThemeP">Asmodian, Elyos or Neutral: it can follow your race.</p></div>
+    </div>
+    <div class="themes">
+      <img src="img/theme-asmodian.png" width="272" height="356" data-i18n-alt="themesAlt1" alt="Asmodian theme" loading="lazy">
+      <img src="img/theme-elyos.png" width="272" height="356" data-i18n-alt="themesAlt2" alt="Elyos theme" loading="lazy">
+      <img src="img/theme-neutral.png" width="270" height="409" data-i18n-alt="themesAlt3" alt="Neutral theme" loading="lazy">
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2 data-i18n="faqTitle">Questions</h2>
+    <details><summary data-i18n="q1">Can I get banned for it?</summary><p data-i18n="a1">A2 PRIME reads the network packets the game receives, through Npcap, like a network monitor, and looks at the screen like a screenshot to see when a game menu or the craft screen is open. It never writes to the game, its memory or its files and sends nothing to the game. Whether a tool is allowed is up to the game's rules, so read them and decide for yourself.</p></details>
+    <details><summary data-i18n="q2">Windows says "Windows protected your PC".</summary><p data-i18n="a2">The program is not signed, so Windows does not know it yet. Click More info, then Run anyway.</p></details>
+    <details><summary data-i18n="q3">Why does it need Npcap?</summary><p data-i18n="a3">Npcap lets it read the game's network traffic. Without it the timers work, but the DPS meter, Combat Logs and everything read from the game do not. Get it free from npcap.com.</p></details>
+    <details><summary data-i18n="q4">Is it free?</summary><p><span data-i18n="a4">Yes, free.</span> <a data-donate hidden href="#" data-i18n="a4b">If you like it, you can support it.</a></p></details>
+    <details><summary data-i18n="q5">It says beta.</summary><p data-i18n="a5">A2 PRIME is in beta: it gets new versions often and updates itself. If something is wrong, tell us on Discord or with Report a problem in the app.</p></details>
+    <details><summary data-i18n="q6">Where is my data?</summary><p data-i18n="a6">On your PC, in %APPDATA%\A2 PRIME. Nothing is uploaded, except a problem report you choose to send.</p></details>
+    <details><summary data-i18n="q7">How do I update?</summary><p data-i18n="a7">You don't: when a new version is out, the app shows Update and installs it.</p></details>
+  </section>
+
+  <section class="notes" id="notes">
+    <h2 data-i18n="notesTitle">Patch notes</h2>
+    <div id="notes-list"><p class="muted"><a href="https://github.com/Mert18799/a2-prime/releases">See the patch notes on GitHub</a></p></div>
+  </section>
+
+  <section class="discord" id="discord">
+    <h2 data-i18n="discordTitle">Join us on Discord</h2>
+    <p data-i18n="discordP">Questions, ideas, bugs: the fastest way to reach us.</p>
+    <a class="btn" href="https://discord.gg/xt2ymkRMrv" data-i18n="discordBtn">Join the Discord</a>
+  </section>
+</main>
+
+<footer>
+  <a href="https://github.com/Mert18799/a2-prime/releases" data-i18n="footReleases">Releases</a>
+  <a data-donate hidden href="#" data-i18n="footSupport">Support</a>
+  <span data-i18n="footNcsoft">Not affiliated with NCSOFT. Aion 2 is a trademark of NCSOFT.</span>
+</footer>
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
